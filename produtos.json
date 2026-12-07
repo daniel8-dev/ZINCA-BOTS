@@ -1,0 +1,18 @@
+[
+  {
+    "id": "produto1",
+    "nome": "Produto Exemplo 1",
+    "preco": 29.90,
+    "descricao": "Descrição curta do produto 1.",
+    "estoque": 10,
+    "emoji": "🎮"
+  },
+  {
+    "id": "produto2",
+    "nome": "Produto Exemplo 2",
+    "preco": 49.90,
+    "descricao": "Descrição curta do produto 2.",
+    "estoque": 5,
+    "emoji": "💎"
+  }
+]
